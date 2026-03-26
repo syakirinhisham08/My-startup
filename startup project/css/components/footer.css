@@ -1,0 +1,25 @@
+.footer {
+  background: #2D3436;
+  color: white;
+  padding: 40px 0px;
+  text-align: center;
+}
+
+.footer .list-inline {
+  list-style: none;
+  padding: 0px;
+}
+
+.footer .list-inline li {
+  display: inline;
+  padding: 0px 15px;
+}
+
+.footer .list-inline i {
+  font-size: 30px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer .list-inline i:hover {
+  color: white;
+}

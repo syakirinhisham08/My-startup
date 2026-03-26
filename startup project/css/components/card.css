@@ -1,0 +1,25 @@
+.card {
+  display: flex;         /* Activates the Flexbox "rubber band" */
+  align-items: center;   /* Vertically centers the text with the image */
+  background: white;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  margin: 10px;          /* Space between cards */
+  flex-basis: 250px;     /* The "ideal" width of the card */
+  flex-grow: 1;          /* Allows cards to grow to fill the row */
+}
+
+.card img {
+  width: 80px;           /* Set a consistent size for your city/feature icons */
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card h3 {
+  flex-grow: 1;          /* Pushes the text to take up the remaining space */
+  padding-left: 20px;
+  margin: 0;
+  font-size: 18px;
+}
